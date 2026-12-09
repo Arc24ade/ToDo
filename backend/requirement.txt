@@ -1,0 +1,25 @@
+express
+npm i -D drizzle-kit@rc
+npm i drizzle-orm@rc @libsql/client dotenv
+cookie-parser
+cors
+bcryptjs
+
+///
+make drizzle.config.js
+
+import 'dotenv/config';
+import { defineConfig } from 'drizzle-kit';
+
+export default defineConfig({
+  out: './drizzle',
+  schema: './src/db/schema.js',
+  dialect: 'sqlite',
+  dbCredentials: {
+    url: process.env.DB_FILE_NAME,
+  },
+});
+///
+
+after that create table and run npx drizzle-kit push
+

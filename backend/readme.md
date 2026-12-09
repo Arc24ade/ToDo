@@ -1,0 +1,5 @@
+DB_FILE_NAME=file:Todo.db
+PORT=8080
+JWT_SECRET=my_secret
+JWT_EXPIRES_IN=1d
+CLIENT_URL=http://localhost:5173
